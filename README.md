@@ -20,7 +20,11 @@ MLB Statcast data from [Baseball Savant](https://baseballsavant.mlb.com), downlo
 
 Open a notebook in Google Colab and choose Runtime, then Run all.
 
-## Coming next
+### Leaderboards (`day2_leaderboards.ipynb`)
 
-- Home run and exit velocity leaderboards
-- Charts, such as an exit velocity histogram and launch angle vs. home runs
+Loads two Baseball Savant CSV files and uses pandas to sort and filter 2026 hitters.
+
+- **Home runs:** Kyle Schwarber and Pete Crow-Armstrong tied for the lead at 45. Ties at the cutoff are kept, so the list has 11 players.
+- **Hardest-hit ball:** Oneil Cruz, 119.0 mph (minimum 50 batted balls).
+- **Hard-hit % (300+ PA):** James Wood, 58.9%.
+- **Power and contact:** Yordan Alvarez (42 HR, 17.2% K) and Junior Caminero (42 HR, 18.4% K) were among the hitters with 30+ home runs and a K% under 20.
