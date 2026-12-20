@@ -28,3 +28,13 @@ Loads two Baseball Savant CSV files and uses pandas to sort and filter 2026 hitt
 - **Hardest-hit ball:** Oneil Cruz, 119.0 mph (minimum 50 batted balls).
 - **Hard-hit % (300+ PA):** James Wood, 58.9%.
 - **Power and contact:** Yordan Alvarez (42 HR, 17.2% K) and Junior Caminero (42 HR, 18.4% K) were among the hitters with 30+ home runs and a K% under 20.
+
+### Charts (`day3_charts.ipynb`)
+
+Draws four charts from 2026 Statcast data with matplotlib.
+
+- **Bar chart:** home run leaders, with ties at the cutoff kept.
+- ![2026 home run leaders](hr_leaders.png)
+- **Scatter plot:** strikeout rate vs. walk rate for hitters with 300+ plate appearances.
+- **Histogram:** Yordan Alvarez's exit velocities, with a line at the 95 mph hard-hit threshold. About 54% of his batted balls were hit that hard, within 0.2 points of Savant's 53.8%.
+- **Scatter plot:** launch angle vs. exit velocity. His home runs cluster between about 20 and 40 degrees at high exit velocities.
