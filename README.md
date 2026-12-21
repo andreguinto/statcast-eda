@@ -34,7 +34,17 @@ Loads two Baseball Savant CSV files and uses pandas to sort and filter 2026 hitt
 Draws four charts from 2026 Statcast data with matplotlib.
 
 - **Bar chart:** home run leaders, with ties at the cutoff kept.
-- ![2026 home run leaders](hr_leaders.png)
+![2026 home run leaders](hr_leaders.png)
 - **Scatter plot:** strikeout rate vs. walk rate for hitters with 300+ plate appearances.
 - **Histogram:** Yordan Alvarez's exit velocities, with a line at the 95 mph hard-hit threshold. About 54% of his batted balls were hit that hard, within 0.2 points of Savant's 53.8%.
 - **Scatter plot:** launch angle vs. exit velocity. His home runs cluster between about 20 and 40 degrees at high exit velocities.
+
+### What correlates with home runs? (`day4_what_correlates_with_hrs.ipynb`)
+
+Compares 10 stats for the 267 hitters with 300+ plate appearances in 2026, using correlation and a heatmap.
+
+- **Strongest link:** barrel rate and home runs per 100 PA (r = 0.82), then hard-hit % (0.66), average exit velocity (0.62) and bat speed (0.59).
+- **Count vs. rate:** the raw home run count is tied to playing time (r = 0.59 with plate appearances, vs. 0.21 for the rate), so the analysis uses home runs per 100 PA.
+- **Caution:** strikeout rate also correlates with home run rate (0.48), and the power stats overlap heavily with each other. These are associations, not causes.
+![Heatmap of correlations between 2026 hitting stats](correlation_heatmap.png)
+![Home run rate vs. barrel rate for 2026 hitters, with a trend line](barrel_vs_hr_rate.png)
