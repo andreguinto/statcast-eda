@@ -48,3 +48,17 @@ Compares 10 stats for the 267 hitters with 300+ plate appearances in 2026, using
 - **Caution:** strikeout rate also correlates with home run rate (0.48), and the power stats overlap heavily with each other. These are associations, not causes.
 ![Heatmap of correlations between 2026 hitting stats](correlation_heatmap.png)
 ![Home run rate vs. barrel rate for 2026 hitters, with a trend line](barrel_vs_hr_rate.png)
+
+### Data cleaning (`day5_data_cleaning.ipynb`)
+
+Cleans a messy pitch-by-pitch download of Yordan Alvarez's 2026 season and logs every step.
+
+| Step | Rows | Columns | Home runs |
+|---|---|---|---|
+| Combined two overlapping downloads | 3,335 | 119 | 52 |
+| Regular season only | 3,179 | 119 | 51 |
+| Removed duplicate pitches | 2,752 | 119 | 42 |
+| Dropped empty columns | 2,752 | 111 | 42 |
+| Kept needed columns and sorted | 2,752 | 22 | 42 |
+
+The cleaned data matches a fresh single download (2,752 rows) and Alvarez's 42 home runs. Missing exit velocity was flagged, not deleted.
