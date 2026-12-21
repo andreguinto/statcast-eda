@@ -62,3 +62,13 @@ Cleans a messy pitch-by-pitch download of Yordan Alvarez's 2026 season and logs 
 | Kept needed columns and sorted | 2,752 | 22 | 42 |
 
 The cleaned data matches a fresh single download (2,752 rows) and Alvarez's 42 home runs. Missing exit velocity was flagged, not deleted.
+
+### Merging tables: who got lucky in 2026? (`day6_merging_tables.ipynb`)
+
+Merges 2026 batting stats from the MLB Stats API with Statcast expected stats from Baseball Savant on the shared MLB player ID, then compares actual and expected wOBA for hitters with 400+ plate appearances.
+
+- **Inner vs. left merge:** 662 hitters matched in both tables. The MLB table has 751, and the 89 with no Statcast row all have zero plate appearances.
+- **Luckiest:** Nolan Arenado (wOBA .349 vs. xwOBA .300), Ceddanne Rafaela and Javier Sanoja.
+- **Unluckiest:** J.T. Realmuto, Bobby Witt Jr. and Salvador Perez.
+- **Caution:** Two Rockies are among the 10 luckiest. Expected stats ignore ballparks, so part of a gap can be the park rather than luck.
+- The merged table is saved as [hitters_2026_batting_statcast.csv](hitters_2026_batting_statcast.csv).
