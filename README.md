@@ -82,4 +82,4 @@ Uses `groupby` on all 2,429 completed 2026 games (from the MLB Stats API) to com
 - **Biggest home/away gap in runs scored:** Royals, 3.62 per game away vs. 4.90 at home.
 - **Day 6 follow-up:** the Royals' park factor is as high as the Rockies', so park alone doesn't explain why Rockies hitters looked lucky and Royals hitters unlucky.
 - **Data quirks:** a rain-suspended game appeared twice (one copy removed), and one rained-out game was never made up.
-- (park_factors.png)
+- ![2026 MLB Park Factors](pak_factors.png)
