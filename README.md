@@ -72,3 +72,14 @@ Merges 2026 batting stats from the MLB Stats API with Statcast expected stats fr
 - **Unluckiest:** J.T. Realmuto, Bobby Witt Jr. and Salvador Perez.
 - **Caution:** Two Rockies are among the 10 luckiest. Expected stats ignore ballparks, so part of a gap can be the park rather than luck.
 - The merged table is saved as [hitters_2026_batting_statcast.csv](hitters_2026_batting_statcast.csv).
+
+### Park factors: home vs. away (`day7_park_factors.ipynb`)
+
+Uses `groupby` on all 2,429 completed 2026 games (from the MLB Stats API) to compare each team's total runs per game at home and away. The ratio is a simple park factor.
+
+- **Most hitter-friendly:** Athletics (1.42), then Royals (1.17), Rockies (1.16) and Phillies (1.16).
+- **Most pitcher-friendly:** ___
+- **Biggest home/away gap in runs scored:** Royals, 3.62 per game away vs. 4.90 at home.
+- **Day 6 follow-up:** the Royals' park factor is as high as the Rockies', so park alone doesn't explain why Rockies hitters looked lucky and Royals hitters unlucky.
+- **Data quirks:** a rain-suspended game appeared twice (one copy removed), and one rained-out game was never made up.
+- (park_factors.png)
