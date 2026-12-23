@@ -83,3 +83,12 @@ Uses `groupby` on all 2,429 completed 2026 games (from the MLB Stats API) to com
 - **Day 6 follow-up:** the Royals' park factor is as high as the Rockies', so park alone doesn't explain why Rockies hitters looked lucky and Royals hitters unlucky.
 - **Data quirks:** a rain-suspended game appeared twice (one copy removed), and one rained-out game was never made up.
 - ![2026 MLB Park Factors](park_factors.png)
+
+### Exploratory analysis: how consistent are MLB offenses? (`day8_offensive_consistency_eda.ipynb`)
+
+Explores runs scored per game for all 30 teams in 2026 with seaborn: a histogram, boxplots, a team-by-month heatmap and a pairplot.
+
+- **Typical game:** 4.48 runs on average (median 4), with 6.2% of team-games shutouts. The most common scores are 2 and 3 runs.
+- **Consistency:** by coefficient of variation, the Rangers, Orioles and Padres were the most consistent offenses, and the Angels, Giants and Mets the least.
+- **Pattern:** the five most consistent offenses won about 50% of their games and the five least consistent about 41%, with similar average runs. The least consistent group also allowed about half a run more per game (4.95 vs. 4.49), so pitching likely explains much of the gap. This is a pattern, not proof.
+- **Checks:** total wins equal the number of games (2,429), and the Orioles' 79 wins in 161 games match their record.
