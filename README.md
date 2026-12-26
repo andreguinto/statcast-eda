@@ -92,3 +92,12 @@ Explores runs scored per game for all 30 teams in 2026 with seaborn: a histogram
 - **Consistency:** by coefficient of variation, the Rangers, Orioles and Padres were the most consistent offenses, and the Angels, Giants and Mets the least.
 - **Pattern:** the five most consistent offenses won about 50% of their games and the five least consistent about 41%, with similar average runs. The least consistent group also allowed about half a run more per game (4.95 vs. 4.49), so pitching likely explains much of the gap. This is a pattern, not proof.
 - **Checks:** total wins equal the number of games (2,429), and the Orioles' 79 wins in 161 games match their record.
+
+### Probability and simulation: how much of OBP is luck? (`day9_probability_simulation.ipynb`)
+
+Simulates thousands of seasons for a hitter with a fixed true OBP, compares the results with the binomial and normal distributions, then estimates how much of the spread in real 2026 OBP is luck.
+
+- **Same talent, different seasons:** a true .340 hitter over 600 plate appearances has a standard deviation of .019, so the middle 95% of his seasons runs from .302 to .377.
+- **Three ways to one answer:** the chance he finishes below .310 is 5.6% by simulation, 5.5% by the exact binomial and 6.0% by the normal approximation.
+- **Real hitters:** among the 137 hitters with 500+ plate appearances in 2026, about 38% of the variance in OBP is luck. The talent standard deviation is about .024, against .019 for luck.
+- **Takeaway:** a month of OBP (about 100 plate appearances) has a luck standard deviation of about .047, twice the talent spread, so it says very little about a hitter.
